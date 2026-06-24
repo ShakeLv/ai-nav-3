@@ -41,6 +41,7 @@ const tools = [
   { name:"Jasper AI", cat:"writing", slug:"jasper-ai", desc:"专业AI写作平台，服务10万+品牌客户，提供50+内容模板，支持SEO优化写作，内容质量高于通用AI助手。", url:"https://jasper.ai", free:false, freeTier:false, pricing:"$49/mo+", rating:8.8, hot:true, tags:["写作","营销"] },
   { name:"Copy.ai", cat:"writing", slug:"copy-ai", desc:"面向营销团队的AI写作工具，一键生成广告文案、邮件序列、社媒内容，已帮助1500万用户完成内容创作。", url:"https://copy.ai", free:false, freeTier:true, pricing:"免费 / $49/mo", rating:8.4, hot:false, tags:["写作","营销"] },
   { name:"Notion AI", cat:"productivity", slug:"notion-ai", desc:"嵌入Notion的AI助手，支持写作润色、内容摘要、翻译、头脑风暴，2024年新增AI数据库查询功能。", url:"https://notion.so", free:false, freeTier:false, pricing:"$10/mo (add-on)", rating:8.6, hot:true, tags:["写作","效率"] },
+  { name:"Remio", cat:"productivity", slug:"remio", desc:"本地优先AI记忆与知识库，索引文件、网页、会议、邮件和笔记，快速找回个人上下文。", url:"https://remio.ai", free:false, freeTier:true, pricing:"免费 / 付费", rating:8.7, hot:true, tags:["知识库","本地优先","效率"] },
   { name:"Writesonic", cat:"writing", slug:"writesonic", desc:"多语言AI写作平台，支持25+语言，内置Surfer SEO集成，自动优化文章关键词密度，适合内容营销团队。", url:"https://writesonic.com", free:false, freeTier:true, pricing:"免费 / $16/mo", rating:8.3, hot:false, tags:["写作","SEO"] },
   // image
   { name:"Midjourney", cat:"image", slug:"midjourney", desc:"业界顶级AI绘画工具，月活超1600万，V6版本图像质量媲美专业摄影，是商业设计师首选AI图像工具。", url:"https://midjourney.com", free:false, freeTier:false, pricing:"$10/mo+", rating:9.4, hot:true, tags:["图像生成","艺术"] },
